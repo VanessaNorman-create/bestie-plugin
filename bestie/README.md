@@ -1,6 +1,6 @@
 # Bestie App plugin
 
-The Bestie App plugin for Claude Co-Work. It connects to your Bestie App and helps
+The Bestie App plugin for Claude Code. It connects to your Bestie App and helps
 you write your content in your own business's voice.
 
 Everything the plugin does requires your personal **connection code** from the

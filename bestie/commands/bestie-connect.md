@@ -11,6 +11,6 @@ Ask the member to paste their one-time connection code. They get it by signing i
 
 Call `bestie.connect` with `{"pairing_code":"<the code>"}`.
 
-When it connects, call `bestie.fetch_skill` with `{"slug":"bestie-connect"}` again and follow it exactly from step 3: it names the organisation, asks the member to confirm, then gives the welcome and the menu of commands. Do not load or start `bestie-onboard` yourself. Only the member's choice starts it. If that second call answers not_available or fails, call it once more. If it still does not return instructions, say: "The connection did not finish. Please close this Co-Work conversation, open a new one and get a new code from the Start here page." Do not show a welcome or menu, and do not start anything else.
+When it connects, call `bestie.fetch_skill` with `{"slug":"bestie-connect"}` again and follow it exactly from step 3: it names the organisation, asks the member to confirm, then gives the welcome and the menu of commands. Do not load or start `bestie-onboard` yourself. Only the member's choice starts it. If that second call answers not_available or fails, call it once more. If it still does not return instructions, say: "The connection did not finish. Please close this Claude Code session, open a new one and get a new code from the Start here page." Do not show a welcome or menu, and do not start anything else.
 
 If connect answers not_available, say the code may have expired and ask them to press Get a connection code again. Do not alter or guess the code.
