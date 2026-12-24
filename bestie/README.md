@@ -8,3 +8,5 @@ Start here page in your Bestie App. Without a code it does nothing, and it carri
 no instructions or secrets: those live securely on the server.
 
 Install from the marketplace, then type `/bestie-connect` and paste your connection code.
+
+Once a week, type `/bestie-weekly-update`. It is the one weekly update for your whole Bestie App.

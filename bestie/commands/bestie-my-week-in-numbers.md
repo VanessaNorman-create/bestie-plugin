@@ -1,5 +1,5 @@
 ---
-description: Your one weekly check for My Bestie Year. Your week in numbers first, from your own Xero if you like, then a few short questions about you, your wins and the week ahead. Skip any you like. Nothing is saved until you say yes.
+description: Just the My Bestie Year part of your weekly update. If your Bestie App has the weekly update switched on, /bestie-weekly-update covers the whole app. Your week in numbers first, from your own Xero if you like, then a few short questions about you, your wins and the week ahead. Skip any you like. Nothing is saved until you say yes.
 disable-model-invocation: false
 ---
 

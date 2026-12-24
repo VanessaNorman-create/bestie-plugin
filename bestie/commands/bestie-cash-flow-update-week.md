@@ -1,5 +1,5 @@
 ---
-description: Bring your Cash Flow Forecaster up to date with one week from your own Xero, in chat. You see a read-back first and nothing is saved until you say yes.
+description: Just the cash flow part of your weekly update. If your Bestie App has the weekly update switched on, /bestie-weekly-update covers the whole app. Brings your Cash Flow Forecaster up to date with one week from your own Xero, in chat. You see a read-back first and nothing is saved until you say yes.
 disable-model-invocation: false
 ---
 
